@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kenali Saku, aplikasi Android dari Offgrid Labs untuk mencatat pengeluaran, membagi tagihan, dan membandingkan harga. Baca panduan dan kebijakan privasi.">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Offgrid Labs | Saku – Catat Uang &amp; Patungan</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="id" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="alternate" hreflang="x-default" href="index.html">
+<link rel="preload" as="font" type="font/woff2" href="inter.woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script src="example.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Langsung ke isi</a>
+<header class="wrap"><div class="nav">
+  <a class="brand" href="index.html" aria-label="Beranda Offgrid Labs"><img width="162" height="40" src="offgrid.svg" alt="Offgrid Labs"></a>
+  <nav aria-label="Utama">
+    <a href="#saku">Saku</a>
+    <a href="#about">Tentang kami</a>
+    <a href="#help">Bantuan</a>
+    <a href="saku-privacy.html" >Privasi</a>
+  </nav>
+  <a class="lang" href="en.html" lang="en" hreflang="en"><svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M2.5 12h19"/></svg>English</a>
+</div></header>
+<main id="main">
+<section class="wrap">
+<div class="hero">
+  <img class="art" alt="" src="saku.webp" width="1796" height="876" fetchpriority="high">
+  <div class="copy">
+    <img src="saku-white.svg" class="word" alt="Saku" width="158" height="40">
+    <h1>Uangku ke mana?<br><em>Cek Saku!<svg viewBox="0 0 270 22" preserveAspectRatio="none" aria-hidden="true"><path d="M3 17Q114 -8 265 9Q274 12 266 14Q121 7 5 22Q-4 21 3 17Z" fill="currentColor"/></svg></em></h1>
+    <p>Catat pengeluaran, bandingkan harga, dan bagi tagihan bareng teman. Tetap bisa dipakai tanpa internet.</p>
+    <a class="start" href="#saku">Jelajahi Saku<svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+  </div>
+</div></section>
+<section id="saku" class="wrap block">
+<div class="section-top"><h2>Sehari-hari bersama Saku</h2><a href="#help" class="status"><svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></svg>Android · Dalam pengujian</a></div>
+<div class="grid">
+  <article class="tile balance"><div class="visual">
+    <div class="panel sum">
+      <div class="sum-head"><span>Sisa anggaran</span><img width="26" height="26" src="saku.svg" alt=""></div>
+      <strong>Rp1.636.000</strong>
+      <div class="progress"><div></div></div>
+      <small>Rp764.000 terpakai dari Rp2.400.000</small>
+    </div>
+  </div>
+  <h3>Pantau anggaran</h3>
+  <p>Catat belanja hari ini dan lihat berapa yang masih bisa kamu pakai sampai akhir bulan.</p></article>
+  <article class="tile split"><div class="visual"><div class="panel people"><div><img alt="" width="36" height="36" src="blue.webp"><span>Naya</span><b>Rp22.000</b></div><div><img alt="" width="36" height="36" src="pink.webp"><span>Rani</span><b>Rp22.000</b></div><div><img alt="" width="36" height="36" src="green.webp"><span>Dimas</span><b>Rp10.000</b></div></div></div>
+  <h3>Patungan sesuai pesanan</h3>
+  <p>Bertiga makan bersama, tapi hanya dua yang pesan minum? Pilih siapa saja yang ikut untuk setiap pesanan.</p></article>
+  <article class="tile price"><div class="visual"><div class="panel calc">
+    <div class="calc-head"><img alt="" src="bottle.webp" width="48" height="48"><div><b>Air mineral</b><small>1 botol Rp5.000 · 3 botol Rp12.000</small></div></div>
+    <div class="controls">
+      <div class="amount"><button type="button" id="less" disabled aria-label="Kurangi satu botol">−</button><b id="qty">4</b><button type="button" id="more" disabled aria-label="Tambah satu botol">+</button></div>
+      <output aria-live="polite" id="cost">Rp17.000</output>
+    </div>
+    <small id="packs">1 paket + 1 botol satuan</small>
+  </div></div>
+  <h3>Bandingkan harga</h3>
+  <p>Pilih jumlah botol di atas. Lihat kombinasi paket dan satuan termurah untuk jumlah yang kamu butuhkan.</p></article>
+</div></section>
+<section class="wrap" id="about">
+  <div class="about">
+    <div class="about-copy"><img class="stamp" alt="" width="53" height="53" src="icon.svg"><h2>Tentang Offgrid Labs</h2>
+    <p>Offgrid Labs adalah pengembang aplikasi independen dari Indonesia. Kami membuat Saku supaya kamu bisa mengecek sisa uang di toko atau membagi struk di meja makan, bahkan saat sinyal hilang.</p></div>
+    <div class="local"><span><svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3.5 2.4 6.1 3 8 3.4v6c0 4.6-3.7 8.7-8 10.6-4.3-1.9-8-6-8-10.6v-6C6 5 9 4 12 2Z"/><path d="m8.5 12 2.3 2.3 4.7-5"/></svg></span><h3>Catatan di perangkatmu</h3>
+    <p>Kamu bisa langsung memakai Saku tanpa membuat akun. Catatan keuangan tersimpan di perangkatmu. Kamu yang menentukan kapan dan ke mana salinannya dibagikan.</p>
+    <a class="link" href="saku-privacy.html">Kebijakan Privasi Saku<svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+  </div></section>
+<section class="wrap block help" id="help">
+  <div><h2>Bantuan Saku</h2><p>Ada pertanyaan atau menemukan kendala? Kirim tipe HP, versi Android, dan langkah yang kamu coba. Jangan sertakan data keuangan pribadi.</p>
+  <a class="mail" href="mailto:Offgridlabs.id@gmail.com?subject=Bantuan%20Saku">Offgridlabs.id@gmail.com <svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+  <div class="faq"><details><summary>Apakah Saku sudah bisa diunduh?<svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>Saku untuk Android masih dalam pengujian internal. Unduhan untuk umum belum tersedia. Kalau ingin ikut mencoba, kirim email ke tim kami.</p></details><details><summary>Apa saja yang bisa dipakai tanpa internet?<svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>Kamu bisa mencatat transaksi, mengatur anggaran, membagi tagihan, dan membandingkan harga tanpa internet. Untuk memperbarui kurs, Saku memerlukan koneksi internet.</p></details><details><summary>Bagaimana cara memindahkan data ke HP baru?<svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>Di HP lama, unduh cadangan JSON dari Pengaturan Saku. Simpan berkas di tempat pribadi, pindahkan ke HP baru, lalu pilih Pulihkan cadangan. Pemulihan mengganti catatan di perangkat tujuan. Pastikan saldo dan riwayat sudah sesuai sebelum menghapus data di HP lama.</p></details><details><summary>Apakah menandai tagihan lunas akan mengirim uang?<svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>Tidak. Tanda lunas hanya memperbarui catatan patungan di perangkatmu. Pembayaran dilakukan sendiri di luar Saku.</p></details><details><summary>Bagaimana cara menghapus catatan?<svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>Hapus transaksi dari riwayat dan bersihkan versi lama di Pengaturan → Cadangan otomatis. Untuk menghapus seluruh data lokal, buka informasi aplikasi Saku di pengaturan Android, lalu hapus data penyimpanan. Berkas yang pernah kamu ekspor perlu dihapus secara terpisah.</p></details></div>
+</section>
+</main>
+<footer class="wrap"><div class="foot">
+  <a class="brand" href="index.html"><img width="162" height="40" src="offgrid.svg" alt="Offgrid Labs"></a>
+  <span>© 2026 Offgrid Labs</span>
+  <a href="saku-privacy.html">Kebijakan Privasi Saku</a>
+  <a href="mailto:Offgridlabs.id@gmail.com">Kontak</a>
+  <a href="#top" class="totop" aria-label="Kembali ke atas"><svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+</div></footer>
+</body></html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Meet Saku, an Android app by Offgrid Labs for tracking expenses, splitting bills and comparing prices. Find support and our privacy policy.">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Offgrid Labs | Saku – Spending &amp; Bill Splitting</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="id" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="alternate" hreflang="x-default" href="index.html">
+<link rel="preload" as="font" type="font/woff2" href="inter.woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script src="example.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap"><div class="nav">
+  <a class="brand" href="en.html" aria-label="Offgrid Labs home"><img width="162" height="40" src="offgrid.svg" alt="Offgrid Labs"></a>
+  <nav aria-label="Main">
+    <a href="#saku">Saku</a>
+    <a href="#about">About us</a>
+    <a href="#help">Support</a>
+    <a href="saku-privacy-en.html" >Privacy</a>
+  </nav>
+  <a class="lang" href="index.html" lang="id" hreflang="id"><svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M2.5 12h19"/></svg>Indonesia</a>
+</div></header>
+<main id="main">
+<section class="wrap">
+<div class="hero">
+  <img class="art" alt="" src="saku.webp" width="1796" height="876" fetchpriority="high">
+  <div class="copy">
+    <img src="saku-white.svg" class="word" alt="Saku" width="158" height="40">
+    <h1>Where did it go?<br><em>Check Saku!<svg viewBox="0 0 270 22" preserveAspectRatio="none" aria-hidden="true"><path d="M3 17Q114 -8 265 9Q274 12 266 14Q121 7 5 22Q-4 21 3 17Z" fill="currentColor"/></svg></em></h1>
+    <p>Track spending, compare prices and split the bill with friends. Saku works offline, too.</p>
+    <a class="start" href="#saku">Explore Saku<svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+  </div>
+</div></section>
+<section id="saku" class="wrap block">
+<div class="section-top"><h2>A day with Saku</h2><a href="#help" class="status"><svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></svg>Android · In testing</a></div>
+<div class="grid">
+  <article class="tile balance"><div class="visual">
+    <div class="panel sum">
+      <div class="sum-head"><span>Budget left</span><img width="26" height="26" src="saku.svg" alt=""></div>
+      <strong>Rp1,636,000</strong>
+      <div class="progress"><div></div></div>
+      <small>Rp764,000 spent of Rp2,400,000</small>
+    </div>
+  </div>
+  <h3>Track your budget</h3>
+  <p>Log today’s shopping and see how much you have left for the rest of the month.</p></article>
+  <article class="tile split"><div class="visual"><div class="panel people"><div><img alt="" width="36" height="36" src="blue.webp"><span>Naya</span><b>Rp22,000</b></div><div><img alt="" width="36" height="36" src="pink.webp"><span>Rani</span><b>Rp22,000</b></div><div><img alt="" width="36" height="36" src="green.webp"><span>Dimas</span><b>Rp10,000</b></div></div></div>
+  <h3>Split by item</h3>
+  <p>Three people shared a meal, but only two ordered drinks? Choose who shares each item.</p></article>
+  <article class="tile price"><div class="visual"><div class="panel calc">
+    <div class="calc-head"><img alt="" src="bottle.webp" width="48" height="48"><div><b>Bottled water</b><small>1 for Rp5,000 · 3 for Rp12,000</small></div></div>
+    <div class="controls">
+      <div class="amount"><button type="button" id="less" disabled aria-label="Remove one bottle">−</button><b id="qty">4</b><button type="button" id="more" disabled aria-label="Add one bottle">+</button></div>
+      <output aria-live="polite" id="cost">Rp17,000</output>
+    </div>
+    <small id="packs">1 pack + 1 single</small>
+  </div></div>
+  <h3>Compare prices</h3>
+  <p>Change the number of bottles above to find the cheapest mix of packs and singles for that quantity.</p></article>
+</div></section>
+<section class="wrap" id="about">
+  <div class="about">
+    <div class="about-copy"><img class="stamp" alt="" width="53" height="53" src="icon.svg"><h2>About Offgrid Labs</h2>
+    <p>Offgrid Labs is an independent app developer based in Indonesia. We made Saku so you can check your budget in a store or split a bill at the table, even when you lose your signal.</p></div>
+    <div class="local"><span><svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3.5 2.4 6.1 3 8 3.4v6c0 4.6-3.7 8.7-8 10.6-4.3-1.9-8-6-8-10.6v-6C6 5 9 4 12 2Z"/><path d="m8.5 12 2.3 2.3 4.7-5"/></svg></span><h3>Records on your device</h3>
+    <p>Start using Saku without creating an account. Your records stay on your device. You decide when to share a copy and who receives it.</p>
+    <a class="link" href="saku-privacy-en.html">Saku Privacy Policy<svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+  </div></section>
+<section class="wrap block help" id="help">
+  <div><h2>Saku support</h2><p>Questions or feedback? Tell us your phone model, Android version and what you tried. Leave out personal financial details.</p>
+  <a class="mail" href="mailto:Offgridlabs.id@gmail.com?subject=Saku%20Support">Offgridlabs.id@gmail.com <svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+  <div class="faq"><details><summary>Can I download Saku yet?<svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>Saku for Android is in internal testing. Public downloads are not available yet. Email us if you would like to help test the app.</p></details><details><summary>What works offline?<svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>Record purchases, set a budget, split bills and compare prices offline. You only need a connection when you want to refresh exchange rates.</p></details><details><summary>How do I move my records to a new phone?<svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>Download a JSON backup from Saku settings on your old phone. Transfer the file privately, then choose Restore backup on the new phone. Restoring replaces the records on the destination device. Check your balance and history before clearing the old phone.</p></details><details><summary>Does marking a bill as paid send money?<svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>No. Marking a bill as paid only updates a record on your device. You handle the payment outside Saku.</p></details><details><summary>How can I delete my data?<svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>Delete transactions from your history and clear older versions in Settings → Automatic backups. To remove all local records, open Saku’s app info in Android settings and clear storage. Delete exported files separately.</p></details></div>
+</section>
+</main>
+<footer class="wrap"><div class="foot">
+  <a class="brand" href="en.html"><img width="162" height="40" src="offgrid.svg" alt="Offgrid Labs"></a>
+  <span>© 2026 Offgrid Labs</span>
+  <a href="saku-privacy-en.html">Saku Privacy Policy</a>
+  <a href="mailto:Offgridlabs.id@gmail.com">Contact</a>
+  <a href="#top" class="totop" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+</div></footer>
+</body></html>
